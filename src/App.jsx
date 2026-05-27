@@ -693,7 +693,7 @@ const maxScore =
                       onChange={(e) =>
                         setBaseCoin(e.target.value)
                       }
-                      placeholder="素コイン"
+                      placeholder="🪙素コイン"
                       className="w-full bg-[#2b3a5c] rounded-2xl p-3 text-sm font-bold outline-none border border-white/10"
                     />
 
@@ -703,7 +703,7 @@ const maxScore =
                       onChange={(e) =>
                         setResultCoin(e.target.value)
                       }
-                      placeholder="リザルトコイン数"
+                      placeholder="💰リザルトコイン数"
                       className="w-full bg-[#2b3a5c] rounded-2xl p-3 text-sm font-bold outline-none border border-white/10"
                     />
 
@@ -713,7 +713,7 @@ const maxScore =
                       onChange={(e) =>
                         setScore(e.target.value)
                       }
-                      placeholder="スコア"
+                      placeholder="⭐️スコア"
                       className="w-full bg-[#2b3a5c] rounded-2xl p-3 text-sm font-bold outline-none border border-white/10"
                     />
 
